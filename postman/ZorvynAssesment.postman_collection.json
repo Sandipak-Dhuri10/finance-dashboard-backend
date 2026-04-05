@@ -1,0 +1,2380 @@
+{
+  "info": {
+    "_postman_id": "4b3fba06-b733-4b93-874f-049ca610972f",
+    "name": "ZorvynAssesment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "43510893",
+    "_collection_link": "https://go.postman.co/collection/43510893-4b3fba06-b733-4b93-874f-049ca610972f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "UserApi",
+      "item": [
+        {
+          "name": "RegistUser2",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"User2\",\r\n  \"email\": \"user2@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "RegistUser2",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"username\": \"User2\",\r\n  \"email\": \"user2@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "text/plain;charset=UTF-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "28"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 20:56:52 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "User registered successfully"
+            }
+          ]
+        },
+        {
+          "name": "AuthUser2",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"user2@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "AuthUser2",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"user2@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "156"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 20:57:19 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMkBnbWFpbC5jb20iLCJpYXQiOjE3NzU0MjI2MzksImV4cCI6MTc3NTUwOTAzOX0.2l0pbE7ufefomvGrRERCgNcWkj-14A0SoCMKV2vavdo\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "GetUser",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMkBnbWFpbC5jb20iLCJpYXQiOjE3NzU0MjI4NDUsImV4cCI6MTc3NTUwOTI0NX0.hAyyVZDkDs9A_OvcZGxuc-6Y2SUinxp6mLpsPBVctp0",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "GetUser",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMkBnbWFpbC5jb20iLCJpYXQiOjE3NzU0MjI4NDUsImV4cCI6MTc3NTUwOTI0NX0.hAyyVZDkDs9A_OvcZGxuc-6Y2SUinxp6mLpsPBVctp0",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "users"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "548"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:01:25 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 1,\n        \"username\": \"testuser\",\n        \"email\": \"test@gmail.com\",\n        \"role\": \"ROLE_VIEWER\",\n        \"status\": \"ACTIVE\",\n        \"createdAt\": \"2026-04-05T17:54:22.889906\"\n    },\n    {\n        \"id\": 2,\n        \"username\": \"sandipak\",\n        \"email\": \"sandipak@gmail.com\",\n        \"role\": \"ROLE_ADMIN\",\n        \"status\": \"ACTIVE\",\n        \"createdAt\": \"2026-04-05T18:11:18.794006\"\n    },\n    {\n        \"id\": 3,\n        \"username\": \"analyst\",\n        \"email\": \"analyst@gmail.com\",\n        \"role\": \"ROLE_ANALYST\",\n        \"status\": \"ACTIVE\",\n        \"createdAt\": \"2026-04-05T23:51:05.130593\"\n    },\n    {\n        \"id\": 4,\n        \"username\": \"User2\",\n        \"email\": \"user2@gmail.com\",\n        \"role\": \"ROLE_ADMIN\",\n        \"status\": \"ACTIVE\",\n        \"createdAt\": \"2026-04-06T02:26:52.215833\"\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "AuthUser3",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"sandipak@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "description": "Testing of the user API and checking if RBAC works"
+    },
+    {
+      "name": "LoginRegisterTest",
+      "item": [
+        {
+          "name": "RegesterTest1",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"testuser3\",\r\n  \"email\": \"test3@gmail.com\",\r\n  \"password\": \"password1234\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "RegesterTest1",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"username\": \"testuser3\",\r\n  \"email\": \"test3@gmail.com\",\r\n  \"password\": \"password1234\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "text/plain;charset=UTF-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "28"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:02:18 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "User registered successfully"
+            }
+          ]
+        },
+        {
+          "name": "LoginTest1",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"test3@gmail.com\",\r\n  \"password\": \"password1234\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "LoginTest1",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"test3@gmail.com\",\r\n  \"password\": \"password1234\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "156"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:03:17 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0M0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MjI5OTcsImV4cCI6MTc3NTUwOTM5N30.qsM2Yry4457M3969IL_6HrncK7UPpWKJix-bAa_RMCE\"\n}"
+            }
+          ]
+        }
+      ],
+      "description": "Initial Test case for testing Register and Login APIs"
+    },
+    {
+      "name": "FinancialRecordApi",
+      "item": [
+        {
+          "name": "Login3",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"sandipak@gmail.com\",\r\n    \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Login3",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"email\": \"sandipak@gmail.com\",\r\n    \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "160"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:03:57 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MjMwMzcsImV4cCI6MTc3NTUwOTQzN30.-dj3hFOSUUcc635Y1G-OEuTUZ5lykgFmgjr9GfnwFnk\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "CreateRecordApiTest",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amount\": 50000,\r\n  \"type\": \"INCOME\",\r\n  \"category\": \"Salary\",\r\n  \"date\": \"2026-04-05\",\r\n  \"notes\": \"Monthly salary\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/records",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "CreateRecordApiTest",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"amount\": 50000,\r\n  \"type\": \"INCOME\",\r\n  \"category\": \"Salary\",\r\n  \"date\": \"2026-04-05\",\r\n  \"notes\": \"Monthly salary\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "160"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:04:48 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 7,\n    \"amount\": 50000,\n    \"type\": \"INCOME\",\n    \"category\": \"Salary\",\n    \"date\": \"2026-04-05\",\n    \"notes\": \"Monthly salary\",\n    \"createdBy\": 2,\n    \"createdAt\": \"2026-04-06T02:34:48.3611267\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "GetAllRecordsApi",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/records",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "GetAllRecordsApi",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "962"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:05:10 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 2,\n        \"amount\": 50000,\n        \"type\": \"INCOME\",\n        \"category\": \"Salary\",\n        \"date\": \"2026-01-10\",\n        \"notes\": \"Jan salary\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:58:32.074341\"\n    },\n    {\n        \"id\": 3,\n        \"amount\": 10000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Rent\",\n        \"date\": \"2026-01-12\",\n        \"notes\": \"House rent\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:58:48.257716\"\n    },\n    {\n        \"id\": 4,\n        \"amount\": 20000,\n        \"type\": \"INCOME\",\n        \"category\": \"Freelance\",\n        \"date\": \"2026-02-05\",\n        \"notes\": \"Side project\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:03.521394\"\n    },\n    {\n        \"id\": 5,\n        \"amount\": 8000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Food\",\n        \"date\": \"2026-02-10\",\n        \"notes\": \"Monthly groceries\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:14.225935\"\n    },\n    {\n        \"id\": 6,\n        \"amount\": 5000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Travel\",\n        \"date\": \"2026-02-15\",\n        \"notes\": \"Trip\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:26.806864\"\n    },\n    {\n        \"id\": 7,\n        \"amount\": 50000,\n        \"type\": \"INCOME\",\n        \"category\": \"Salary\",\n        \"date\": \"2026-04-05\",\n        \"notes\": \"Monthly salary\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-06T02:34:48.361127\"\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "GetRecordByIDApi",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/records/7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records",
+                "7"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "GetRecordByIDApi",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/records/7",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records",
+                    "7"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "162"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:06:07 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 7,\n    \"amount\": 50000,\n    \"type\": \"INCOME\",\n    \"category\": \"Salary\",\n    \"date\": \"2026-04-05\",\n    \"notes\": \"Monthly salary\",\n    \"createdBy\": 2,\n    \"createdAt\": \"2026-04-06T02:34:48.361127\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "UpdateRecordApi",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amount\": 60000,\r\n  \"type\": \"INCOME\",\r\n  \"category\": \"Salary\",\r\n  \"date\": \"2026-04-05\",\r\n  \"notes\": \"Updated salary\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/records/7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records",
+                "7"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "UpdateRecordApi",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"amount\": 60000,\r\n  \"type\": \"INCOME\",\r\n  \"category\": \"Salary\",\r\n  \"date\": \"2026-04-05\",\r\n  \"notes\": \"Updated salary\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/records/7",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records",
+                    "7"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "159"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:07:29 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 7,\n    \"amount\": 60000,\n    \"type\": \"INCOME\",\n    \"category\": \"Salary\",\n    \"date\": \"2026-04-05\",\n    \"notes\": \"Updated salary\",\n    \"createdBy\": 2,\n    \"createdAt\": \"2026-04-06T02:34:48.361127\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "DeleteRecordApi",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/records/7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records",
+                "7"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "DeleteRecordApi",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/records/7",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records",
+                    "7"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "text/plain;charset=UTF-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "27"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:08:02 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "Record deleted successfully"
+            }
+          ]
+        },
+        {
+          "name": "AfterDeleteCheck",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/records",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "AfterDeleteCheck",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzUzOTc5MTksImV4cCI6MTc3NTQ4NDMxOX0.kyRq6EgnkiQqBbEK1J1NfB1CX-xtInKEC61i59gXuBI",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "799"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 21:08:18 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 2,\n        \"amount\": 50000,\n        \"type\": \"INCOME\",\n        \"category\": \"Salary\",\n        \"date\": \"2026-01-10\",\n        \"notes\": \"Jan salary\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:58:32.074341\"\n    },\n    {\n        \"id\": 3,\n        \"amount\": 10000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Rent\",\n        \"date\": \"2026-01-12\",\n        \"notes\": \"House rent\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:58:48.257716\"\n    },\n    {\n        \"id\": 4,\n        \"amount\": 20000,\n        \"type\": \"INCOME\",\n        \"category\": \"Freelance\",\n        \"date\": \"2026-02-05\",\n        \"notes\": \"Side project\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:03.521394\"\n    },\n    {\n        \"id\": 5,\n        \"amount\": 8000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Food\",\n        \"date\": \"2026-02-10\",\n        \"notes\": \"Monthly groceries\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:14.225935\"\n    },\n    {\n        \"id\": 6,\n        \"amount\": 5000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Travel\",\n        \"date\": \"2026-02-15\",\n        \"notes\": \"Trip\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:26.806864\"\n    }\n]"
+            }
+          ]
+        }
+      ],
+      "description": "Testing of the Financial Record Apis"
+    },
+    {
+      "name": "AnalyticsDashboardApi",
+      "item": [
+        {
+          "name": "CreateViewerRole",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"analyst\",\r\n  \"email\": \"analyst@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "CreateViewerRole",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"username\": \"analyst\",\r\n  \"email\": \"analyst@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "text/plain;charset=UTF-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "28"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:21:05 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "User registered successfully"
+            }
+          ]
+        },
+        {
+          "name": "ViewerLogin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"test@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "ViewerLogin",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"test@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "155"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:24:55 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0QGdtYWlsLmNvbSIsImlhdCI6MTc3NTQxMzQ5NSwiZXhwIjoxNzc1NDk5ODk1fQ.ytzvjcN6X2nUKSwBtPd8pzJQweyAfjHt1gAH5DIsmBw\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "AdminLogin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"sandipak@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "AdminLogin",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"sandipak@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "160"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:25:48 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "AnalystLogin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"analyst@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "AnalystLogin",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"analyst@gmail.com\",\r\n  \"password\": \"password123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "159"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:26:25 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhbmFseXN0QGdtYWlsLmNvbSIsImlhdCI6MTc3NTQxMzU4NSwiZXhwIjoxNzc1NDk5OTg1fQ.mJiZyYIteRi8x-t_PaDeR0cNkFuMbDmTV8GeKylV-ng\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "CreateRecord",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amount\": 5000,\r\n  \"type\": \"EXPENSE\",\r\n  \"category\": \"Travel\",\r\n  \"date\": \"2026-02-15\",\r\n  \"notes\": \"Trip\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/records",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "records"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "CreateRecord",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"amount\": 5000,\r\n  \"type\": \"EXPENSE\",\r\n  \"category\": \"Travel\",\r\n  \"date\": \"2026-02-15\",\r\n  \"notes\": \"Trip\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "150"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:29:26 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 6,\n    \"amount\": 5000,\n    \"type\": \"EXPENSE\",\n    \"category\": \"Travel\",\n    \"date\": \"2026-02-15\",\n    \"notes\": \"Trip\",\n    \"createdBy\": 2,\n    \"createdAt\": \"2026-04-05T23:59:26.8068642\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "GetSummaryAPITest",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/dashboard/summary",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "dashboard",
+                "summary"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "GetSummaryAPITest",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/dashboard/summary",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "dashboard",
+                    "summary"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "88"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:31:41 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"totalIncome\": 70000,\n    \"totalExpenses\": 23000,\n    \"netBalance\": 47000,\n    \"currency\": \"INR\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "ByCategoryApiTest",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/dashboard/by-category",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "dashboard",
+                "by-category"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "ByCategoryApiTest",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/dashboard/by-category",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "dashboard",
+                    "by-category"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "223"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:34:39 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"category\": \"Travel\",\n        \"totalAmount\": 5000\n    },\n    {\n        \"category\": \"Salary\",\n        \"totalAmount\": 50000\n    },\n    {\n        \"category\": \"Freelance\",\n        \"totalAmount\": 20000\n    },\n    {\n        \"category\": \"Food\",\n        \"totalAmount\": 8000\n    },\n    {\n        \"category\": \"Rent\",\n        \"totalAmount\": 10000\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "TrendsAPITest",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/dashboard/by-category",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "dashboard",
+                "by-category"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "TrendsAPITest",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/dashboard/trends",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "dashboard",
+                    "trends"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "137"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:35:53 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"month\": \"2026-01\",\n        \"totalIncome\": 50000,\n        \"totalExpenses\": 10000\n    },\n    {\n        \"month\": \"2026-02\",\n        \"totalIncome\": 20000,\n        \"totalExpenses\": 13000\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "RecentApiTest",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8081/api/dashboard/recent",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "api",
+                "dashboard",
+                "recent"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "RecentApiTest",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kaXBha0BnbWFpbC5jb20iLCJpYXQiOjE3NzU0MTM1NDgsImV4cCI6MTc3NTQ5OTk0OH0.PKjY3rrDu44eukXHP1S9URlBPBg7WpG0oMkDYv3Abu4",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:8081/api/dashboard/recent",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "dashboard",
+                    "recent"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "799"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 05 Apr 2026 18:36:35 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 6,\n        \"amount\": 5000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Travel\",\n        \"date\": \"2026-02-15\",\n        \"notes\": \"Trip\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:26.806864\"\n    },\n    {\n        \"id\": 5,\n        \"amount\": 8000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Food\",\n        \"date\": \"2026-02-10\",\n        \"notes\": \"Monthly groceries\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:14.225935\"\n    },\n    {\n        \"id\": 4,\n        \"amount\": 20000,\n        \"type\": \"INCOME\",\n        \"category\": \"Freelance\",\n        \"date\": \"2026-02-05\",\n        \"notes\": \"Side project\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:59:03.521394\"\n    },\n    {\n        \"id\": 3,\n        \"amount\": 10000,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Rent\",\n        \"date\": \"2026-01-12\",\n        \"notes\": \"House rent\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:58:48.257716\"\n    },\n    {\n        \"id\": 2,\n        \"amount\": 50000,\n        \"type\": \"INCOME\",\n        \"category\": \"Salary\",\n        \"date\": \"2026-01-10\",\n        \"notes\": \"Jan salary\",\n        \"createdBy\": 2,\n        \"createdAt\": \"2026-04-05T23:58:32.074341\"\n    }\n]"
+            }
+          ]
+        }
+      ],
+      "description": "Test of all Analytics Dashboard APIs and RBAC ckeck for the same"
+    }
+  ]
+}

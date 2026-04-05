@@ -219,8 +219,22 @@ Handled cases include:
 - Server errors
 
 ---
+## 11. API Testing
 
-## 11. Testing
+All APIs have been tested using Postman.
+
+The complete Postman collection is available in the repository:
+
+/postman/FinanceDashboard.postman_collection.json
+
+It includes:
+- Authentication APIs
+- User management APIs
+- Financial record APIs
+- Dashboard analytics APIs
+
+---
+## 12. Testing
 
 Unit tests are implemented for:
 
@@ -236,7 +250,7 @@ Tools used:
 
 ---
 
-## 12. Assumptions
+## 13. Assumptions
 
 - Default user role is VIEWER
 - Currency is fixed (INR)
@@ -246,7 +260,7 @@ Tools used:
 
 ---
 
-## 13. Limitations
+## 14. Limitations
 
 - No frontend integration
 - No caching layer
@@ -255,6 +269,6 @@ Tools used:
 
 ---
 
-## 14. Author
+## 15. Author
 
 Sandipak Dhuri
