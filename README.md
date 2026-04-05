@@ -41,6 +41,7 @@ The system is designed with a clean layered architecture and focuses on maintain
 ---
 
 ## 4. Project Structure
+```
 src/main/java/com/sandipak/financedashboard/
 │
 ├── config/ Security configuration
@@ -52,7 +53,7 @@ src/main/java/com/sandipak/financedashboard/
 ├── exception/ Custom exceptions and handlers
 ├── security/ JWT utilities and filters
 └── util/ Utility classes
-
+```
 ---
 
 ## 5. Setup Instructions
@@ -66,13 +67,14 @@ src/main/java/com/sandipak/financedashboard/
 ---
 
 ### 5.2 Clone the Repository
-git clone https://github.com/Sandipak-Dhuri10/finance-dashboard-backend.git
+
+git clone https://github.com/Sandipak-Dhuri10/finance-dashboard-backend.git  
 cd financedashboard
 
 ---
 
 ### 5.3 Configure Database
-
+```
 Update `application.properties`:
 spring.datasource.url=jdbc:postgresql://localhost:5432/finance_db
 spring.datasource.username=postgres
@@ -80,13 +82,13 @@ spring.datasource.password=Minal#1928
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
-
+```
 ---
 
-### 5.4 Run the Application
+### 5.4 Run the Application  
 mvn spring-boot:run
 
-The application will start at:
+The application will start at:  
 http://localhost:8081
 
 ---
@@ -96,32 +98,32 @@ http://localhost:8081
 ### Register
 
 **POST** `/api/auth/register`
-
+```
 Request body:
 {
 "username": "testuser",
 "email": "test@gmail.com",
 "password": "password123"
 }
-
+```
 ---
 
 ### Login
 
 **POST** `/api/auth/login`
-
+```
 Response:
 {
 "token": "JWT_TOKEN"
 }
-
+```
 ---
 
 ### Using the Token
-
+```
 Include the token in all secured requests:
 Authorization: Bearer <JWT_TOKEN>
-
+```
 ---
 
 ## 7. Roles and Permissions
@@ -197,7 +199,7 @@ The `/api/records` endpoint supports:
 ---
 
 ## 10. Error Handling
-
+```
 All errors follow a consistent format:
 {
 "status": 404,
@@ -206,7 +208,7 @@ All errors follow a consistent format:
 "path": "/api/users/10",
 "timestamp": "2026-04-05T19:30:00"
 }
-
+```
 Handled cases include:
 
 - Validation errors
